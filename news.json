@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-29T03:34+00:00",
+  "updatedAt": "2026-11-30T04:01+00:00",
   "items": [
     {
-      "category": "汽车供应链",
-      "date": "2026-11-28",
-      "source": "InsideEVs",
-      "title": "Europe Is Learning An Uncomfortable Truth About Local Battery Production - InsideEVs",
+      "category": "科技供应链",
+      "date": "2026-11-29",
+      "source": "Convergence Now",
+      "title": "How India’s Chip Manufacturing Boom Could Change Gadget Prices - Convergence Now",
       "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
       "status": "待核验",
-      "stage": "汽车供应链",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2VYVzRuc3QzSVNnbHd5aWF2OVZmM1FkRXYydk5iNUkzTHZVUVRIVTFrSlRfZXhBdzdDUkxubEtRREhxQ0hOQ3FMMWE0U0xMTEZpTU5UcTB0NExVUWxXR29DZUlfdTlzZFR6TjBNa3c0MDRVTHJfOERSOE5zQVl1QmN6VFYtUGF3dFJF?oc=5"
+      "stage": "科技供应链",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZURBdkZHVjNHS2RhQ0FyaGItUERrSGIyZGtkcmZMNVlUOWRwTTJBWDVYNm5IeEsxN0R4elU1NmItS2RDQUFadkQxc196T0JlS2pXVFY3VFZjRUpMTU5BTVNocFhfcVI2ajJNQ2VPWVp1UklEMXVtd2RxX3NYTXA0NG5rZGJLUnZyTl90c0hwQzRUSGtUVGNJY25Zb3UwVE5Wc1ZsdmFtYzg?oc=5"
     },
     {
       "category": "中国供应链",
@@ -33,6 +33,16 @@
     },
     {
       "category": "汽车供应链",
+      "date": "2026-11-25",
+      "source": "South China Morning Post",
+      "title": "No longer just CATL: why Xpeng is bringing more battery work in-house - South China Morning Post",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "汽车供应链",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbjl3bFhPeEh2eFZPSGhmeDAtdlE0UnQ0ekNzREtSeVc1eVB1bmJkbHdlSEJHZ3ByeW9YV0ppWGZjd0d2c3JiVklsbF9wSTZnY3NfUnJKbHctTHRGQkJNS0tSUGVfWHpMaHVqZUdja19zcVNKTGZtaFkyWjZmd1poSkRiV1JsTXhROG9UWXNCRkxrRW1tQ3MyTlpJWHFTU3N4bEQzeXlPM19fRzBocVpmNThhZW5oeUt4d2hPWjJ2eTJDelRXT3JNb0RR?oc=5"
+    },
+    {
+      "category": "汽车供应链",
       "date": "2026-11-23",
       "source": "Inspenet",
       "title": "The Impact of Electric Vehicles on Transportation - Inspenet",
@@ -50,6 +60,26 @@
       "status": "待核验",
       "stage": "汽车供应链",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcU9wUmUxVU5nVmhOUS1FQWc5S0xsem1LLTJJeFM1UXk3a1lIeFNlbU4yX2c4ODYwb3B4MW12bGRsOUpYWU5mbms5TUZIVkRQcEZUQl96emxWZ09fcElTdmVuNHNEclNIUGNlZHdLUGtNUTRoRENRbUNrMHZ3VDhTQ185WDBMTzdpUnZzNVJUNjZRbHdqVE9QNkc4MENRaDBR?oc=5"
+    },
+    {
+      "category": "汽车供应链",
+      "date": "2026-11-20",
+      "source": "Automotive News",
+      "title": "China batteries vs. foreign oil: The U.S. energy dilemma and the auto industry - Automotive News",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "汽车供应链",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTE5FV0ZWNlI1R2RRUFVSc1BkLXlrdXZJN2Nha1I1TWlWd2l0RllzVjdKUi1rWXNpc1ZENFpZQW5mQ1hxczB3N1dnSVhSX2VKN1BnNVhpWHFybHhocjc5OFhrc3ZVUGFoQm01cGt6TFI3dXJscUxRRVBncFA2cFZQM2YydzF4NzEtcUFZ?oc=5"
+    },
+    {
+      "category": "能源与原材料",
+      "date": "2026-11-19",
+      "source": "King's College London",
+      "title": "Beyond extraction at COP31: Building just and circular battery value chains for the global energy transition in developing economies | Feature from King's College London - King's College London",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "原材料",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10RTNLQXNPNV80ZFFYZlhkX0lNTzdlaC1GYjhOZDJ5Ri0yeWRpc3JXUWtQLU90dV91aTkxdUdHMFJUOHVfZlpFdXpvRGhMelBscHJCd0h6Q0Q0S2hO?oc=5"
     },
     {
       "category": "中国供应链",
@@ -72,16 +102,6 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc2RQQVlwUV9UYlkzcnpHd3NtYzduOW5jYUh2LVBTZXRob09JajY1eUlQSnhQQnlVbUdtQTRjLXh2dDVCQVB6LXBVWUVySTFVdU5HOGZqQ1ZfQWdVeFhFNmlRTXhFYWstQzRhOEVvRUo0LWFhN2lBUEZKc0pCVDB6SmJ1YzNDY1hueXhOYW9weGY5elZJVnMzSWdINjlmQkNaZDk0cjNqaVl1b2tFUEtB?oc=5"
     },
     {
-      "category": "供应链视角",
-      "date": "2026-11-19",
-      "source": "Kean University",
-      "title": "Kean University Supply Chain Degree Prepares Students for Maritime Careers - Kean University",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "供应链",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVEhQRGhxNnAzMTFtOEZBWFA5X1FqOXU3VkNxVjd1TDAwdV9Dd0lYTjhMSUljdEZZWEZ6YS1oZWFidTRjeWxjMnVrdGFWeVJZZDZ5bmxTNm8xZk51Y21aOVl5X0hkT3lEbURnS3AyTUFoQzlCUUE2RnE0MUxoQkpYTGJ4b1lqeXI5TjB5UVdDOXVqZURaZHRSSTRual8?oc=5"
-    },
-    {
       "category": "汽车供应链",
       "date": "2026-11-19",
       "source": "Foley & Lardner LLP",
@@ -90,16 +110,6 @@
       "status": "待核验",
       "stage": "汽车供应链",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUEtHRHlxdzNKUWFhYVhvc0hNc2l1N2o0SS13YWFScjhUWTE0NkpCNU9HRHBfRmRhdWtOQUZSZXdmbWdiNlByRGp5RGZtbExXanBJbUJNZlY1dWpMYk9yektrbnpEb2s2b0V2S2RzSXQ0Rjh1a2RMV2ljM1lJT19Ga3A1YkhoM0hzTnUwMDlvRVN1eHNlaHhXVXVfa2xld010bjNxaHlUU3Z1X1NGYmRLQUkyLUx5NmJmUWlMUW5WV2V1S3VycTFJdTlZMHEwZl9UdGRzbm9Mc1k5WDRnTzg1bURJSUFGYWc4UXNkWFQ2ZW01dmlT?oc=5"
-    },
-    {
-      "category": "贸易与政策",
-      "date": "2026-11-12",
-      "source": "Sandler, Travis & Rosenberg, P.A.",
-      "title": "Excess Capacity Tariffs: Will They or Won’t They? Part 2 - Sandler, Travis & Rosenberg, P.A.",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "贸易与政策",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjNDTVFrbzhRZ3BoRTVoaVprYzQ3VHc2Rm1WTGRTRDd0dm95clp5SktZSXBQNkF5NzdjMVFEaUJXM1VmZVotSHlRUUVBVE9WU2l0RHphQ0EzUl94Y1FrdV9RMUlsWEx4U0dBWHROTGtEMzRhdkdOMUY5NDA4SWhBeFQxb214Sl9NRVdfOWtybmNnTnF0ZGpuMnZNRlgwMFdzYWxydWUtVDRFRnNCN0VyLVV2N0NHZG5SNmlOb3MtM3hVOFk?oc=5"
     },
     {
       "category": "汽车供应链",
@@ -132,14 +142,14 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10ZGllZmF6c0hVN3NKUllOVHFYVzl3OGJjY21VSm0zMU5EOVdkOWZmRlVVRU9QbDRTdWdsQjlkbVEtb1R0Zkh5bFY3YmpmWTFOTGdmUWplZlcwSVFqVGFrTFlWbHRWYWdoWnJ0UzR3?oc=5"
     },
     {
-      "category": "供应链视角",
-      "date": "2026-11-04",
-      "source": "SupplyChainBrain",
-      "title": "Procurement Leaders Say AI and Digital Fluency Will Be Most Needed Skill in 2030 - SupplyChainBrain",
+      "category": "科技供应链",
+      "date": "2026-11-02",
+      "source": "Fortune Business Insights",
+      "title": "Semiconductor Market Size, Share and Forecast Analysis 2034 - Fortune Business Insights",
       "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
       "status": "待核验",
-      "stage": "供应链",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeEVDSGxXT0p6Z3A2QjRYUVlPWEhRbXlIWWhNbzB1cGlIUkRxUzJXazlvbGxmTUxzU0R4MW1YXzR0NjR5QWZLZ01QOHhXb3M2NlNTV3ByTzgwMnZDMXZYQkV2V0toNkk1N1ZRNVNCVzdjT1JXWGhqWnp3QmxKMzFvSEZISFFHUVh1M0s3cFFsN3EwaXFzQXlVbG1vNTRnekVYVnpzYkdxT2V3U3doZDBMTGFIU01qY3JzTnQtT0t6Wm5Sd055b2dnT1lMZlZfWmhCU2JhVGtERVdPN0Vwc3FpOQ?oc=5"
+      "stage": "科技供应链",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JOG9LeWFiS2JJRzEydzhLaVh2VGphZ0hINXViT0pZeXNTeWw0R3ZmZGppN2JhLU1sVUdiQ21iNEpUWGY1UVVBSEs5YlRwSlJmWDV3WkxYaWpkdGFJRXVtdnAyWllaeXR6S2U3SHBLQjFpWVFZNnc?oc=5"
     },
     {
       "category": "时尚供应链",
@@ -152,16 +162,6 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81NEkxOHRtdTBTOXZNSHB2VS1zeHM5bHNvSVd2d3AwX2thUjE1UGNSck91OVhKWXVTTmpiTy1pS2gtdE9xZFBWcUIwLTBhdVFJZlpkYWRyeDY0a3I4aXNXdUVOS2pxMzNBSEd3Q205Sng5ODFLaWI0OXVPOWg?oc=5"
     },
     {
-      "category": "贸易与政策",
-      "date": "2026-10-23",
-      "source": "Sandler, Travis & Rosenberg, P.A.",
-      "title": "USDA to Play Role in Preferential Tariff Treatment for Apparel Imports - Sandler, Travis & Rosenberg, P.A.",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "贸易与政策",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeGxQTEc4dm5ZTEJxSHNpekRoR3c1WFYwaWJQZmx4c3hxSi1Kc3BXRjNzVDUzSHdGaFdkVk9kWm01ZWdlZHVpeUdCS2NFT2tUNV8tS1R5RDBKUWtxbklGNFB6RHNlcDhLZjE2QUd6WGFRN00xWHBFRlFnN3VvUDVzbHhscjdSbmVJLVM2azVqM1N0cVpuQkpqeEYxRXpwbUx0ZDJvY0ZRY0RsalV2YzM3YmkzQXhFTWxzTFBDbkNveV8taUZXSnJqS3NuRjJzS3NSdFlDbjRjWlM?oc=5"
-    },
-    {
       "category": "汽车供应链",
       "date": "2026-10-23",
       "source": "South Carolina Department of Commerce",
@@ -170,6 +170,16 @@
       "status": "待核验",
       "stage": "汽车供应链",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6TElEZnprcnJ2dm9nUklFY25rWjZFOUlucjJoakg1VUx6bnR5TkRSeFRIZWdpV2l6cFd5bDRQbTlBbFNKSm05aUpvQndGdzdKTVE0bmN4ME9mOHpnVTZUdQ?oc=5"
+    },
+    {
+      "category": "能源与原材料",
+      "date": "2026-10-08",
+      "source": "Ellen MacArthur Foundation",
+      "title": "Critical Minerals: Energy transition - Ellen MacArthur Foundation",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "原材料",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVUpUenZZeldRdVY0cWU1cHVKV1NxQlZXOUc5SnZPaHhrd05YZFQ2Y0JHM1NRLXYzWW9LZlJQYjlYb3NORTE3ODVucFdzanJHU19DTnUyQUQ4VzVhUXdkMmd6QS1YbWVJVVVaMVVRMzRrcmozWVBCRmR2dnNuYlJSVUpB?oc=5"
     },
     {
       "category": "供应商视角",
@@ -190,16 +200,6 @@
       "status": "待核验",
       "stage": "区域供应链",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVG1CUXlXR3NzMExSU21RSHlfTnRnNTJ5VWI1MktxTjVCbHZfSTVzUXo2aU9FSlNxVWJ0aFBTREIxb0lXN2FwVTdTVVNhWVBXMWVxWV81VTNUVGFWTUJMMmNWVjF3M2c4bjN3QWpfb0duX19leTVqNjNScEllQlFMRg?oc=5"
-    },
-    {
-      "category": "中国供应链",
-      "date": "2026-10-01",
-      "source": "CEO Insights Asia",
-      "title": "From China+1 to China+Many: How Asian Companies Are Redesigning Supply Chains - CEO Insights Asia",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "中国供应链",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZWRVcS1LMEFTeTZkZ29iakZiV3A3SGxsSXZqNE15azFiUVdyZi1RLTlnSTFULWNRV3I5VHZPMUk1SVlVdHktSkpNbDdvRzVpcUlLR1hfd1RVUkpUZVY4blQxbFN6TWs4RzhubS1QLVdlcVlkQ1ZLUHZxVTA3TWVMMWt2OElUUHZsZDltTE5idXBCNDFfdkJEV0ltUURGeUpfbjVsQ25OenA4X2RINGdhWnprR1NoVDg5NHNmVkxnZWdIRy1uTXl1R3lFMWtPaW1JVnFiWA?oc=5"
     }
   ]
 }
