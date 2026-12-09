@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-08T08:03+00:00",
+  "updatedAt": "2026-12-09T07:32+00:00",
   "items": [
+    {
+      "category": "能源与原材料",
+      "date": "2026-12-08",
+      "source": "Benchmark Source",
+      "title": "Lithium’s Next Demand Wave: BESS, Datacentres and the Supply Challenge - Benchmark Source",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "原材料",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWll6RDdaeGFhXzcyaXVleThmbmN2OVI0bHhnNEt1ZkNreFlkWHRydVBCVlZuUFdoaDhxZTlXM0VpVV9NMFZvM3RteHRGejFUMjhxUHNrSUM5MFlXdlpLMTBxNDVpQllaZXlTd09oU0owLVAzQVE0UFAwd01DZVdHTXJRaGgtNHJWeEo3YTljM3oxeDBjT2pzTkpWRHdKMGdKcWE5NExITjJfVDJuR1c5d0dhV2ZUYnFi?oc=5"
+    },
+    {
+      "category": "供应链视角",
+      "date": "2026-12-08",
+      "source": "thenational.co.za",
+      "title": "Supply-chain disruption creates opportunity for African manufacturers - thenational.co.za",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "供应链",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWUw1ZlRmR29RNXJNQVhMWmM5eU5fX2lLVEhRdXZ6Q2d4N2xwM0lQdzJWS01qbmNONXpKXzZsaERrTU82bHZzZ0xOemJkY1lQWUp0RDl3a1ZvalhBeFNMeUJnZ0kyQzJ6cVB3akhkY0FYbzdVejRQbndTOUh3Mlk3QTRrWm0zc1pPMUhPcWlsSGZiZW5mOWwtc0ZIQUtyb3FObUNOWmdsSmdfRDQ?oc=5"
+    },
+    {
+      "category": "汽车供应链",
+      "date": "2026-12-08",
+      "source": "Supply Chain Digital",
+      "title": "LG Energy Cyberattack Stoppage Raises EV Supply Chain Risks - Supply Chain Digital",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "汽车供应链",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcUdvNWd5bkdiUUg3NWVzWmNkQ3NJSjdXRU1yNWViSWNQUzRqUkRMX1RLTmxrMXp5akhhSWtBZkIyQWExcm5kMnF1OXh2YjVhbTU4Z0NwMVczVEdZemo1Y0RIOUFPYnBiZ3V2bWdSRWVfZ0stX0NKX3pLYWlKQktMQm5wWWc5VUM0S2dKZl9sNjlERTFHZXZIOHBESEFDdDIxUllSOENRU1N1N3FpVXhMb3Z5U2htQ2V3OUF3WU9DM1lzUFFZdnhlVw?oc=5"
+    },
     {
       "category": "供应商视角",
       "date": "2026-12-07",
@@ -10,26 +40,6 @@
       "status": "待核验",
       "stage": "供应商",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjA1R3VoZTJJUjJSNUxhQzdPcUwwVEI3TlotcHp2dVpfSTI2WGJTTjlFSkJ4R00zak9ONXhyUWk0U2JudFFjbHpEcjF4MU12SlEwVjRURThkdzg3N1NZeTgzUFppcERnblpTYlNJamVyemVCdjJQR254NjFrUzg1ckxFMFcxQ1JSQkZIT0ZCREpEdmljMml6Y1Y3WUZaSjUwU0doOE95QllrdnY0c3JkaXdZM2R2NkdqQ2RJSDUza2RIUUpXRXhJaEpCVW0yczU3WjR1UktR?oc=5"
-    },
-    {
-      "category": "汽车供应链",
-      "date": "2026-12-07",
-      "source": "Fuel Cells Works",
-      "title": "DHL Launches EV Battery Logistics Network in India - Fuel Cells Works",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "汽车供应链",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbTBRakxCS2ZwS1dnODB0UTBMT1dYT1E5clpGRDFIS2ZadFkxWWdXT2RIS2lDbU41RkVJVzhITWpjdkJLcGdCbVlMc3c5RjBTY0hjODVfOXVDd0NVOUc3RlQyUEJLMVBmQnROUGdCZ3g4TUR6SWFoeURmMjlhV3FUdWFjeTVUbGk3VGxYY2E2d0VveXc2SVlaMFpfeEItX0ZHcURCWnNPUmx5c05oTTByWlhPeDlJX0Zya0NLOUR4LWdIQmVTNnM0Xw?oc=5"
-    },
-    {
-      "category": "科技供应链",
-      "date": "2026-12-07",
-      "source": "electronics.economictimes.indiatimes.com",
-      "title": "Suvarna Innovations to set up copper-alloy leadframe manufacturing facility for chip packaging - electronics.economictimes.indiatimes.com",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "科技供应链",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPb01uNUUtcTUzcGJ0ZjZFdlo3LUQ1MUdJRi02V1BnWkxqZlY1bm5QU0ZoOElWdXVjNFMyMkRKR3lOVnY4amZBdWRTTWlWWi03NjFXdzM3SnA2N3JuVmp2dG1MeGFMUTEzcTBISjh5VGsxaVdtUlhCaGR3RFl4Y2RtdW9OcWN6SzdoV0lUYXFVTHRZcGhWMXZWOEpFeUhxaTBQcWFNR1lvbDhxS1E3bFVBaUZIZFFtb2pqNk5ZLUpaamh3RnZ4dnI4eTk5LXhuY1F3ZTUwMVpRTDVFemZaMEZWWFl3cFFNRnJOVHpKWEJiQWItclhrVnc5YW1ja1o0aHVqU3fSAYcCQVVfeXFMTUJpeEpXRTlEVmZaazlpTGQwS1JrcThsazFUbnBSWGMwWHNpcEFvRlVjaWhSaDA3RWwxXzNtRUc4Yk5TMlFLWEFSczZEYXp4UVpKTXZnVG93WnQwWHBPS0hhelNEVWxqWGFsMnNGZk1rYzFCc0dqVzZFMG8yZWYxRWw3ZVhFMEl5a3hvVWN6allhaTYya3dyeVcxMlRPRGNVSFJVaGNhTGk0akNINFYzdjZXai1CajJWSXh5MVdjeGlJTmxKUW9tZk5UWVZTTnczMGdKSms5NDRVVF8wSUc5WXNKT0swRUM4OVhob0RBR09zT21yU0ZsR0h6YllwZGRKRGlGcVA3MkE?oc=5"
     },
     {
       "category": "中国供应链",
@@ -84,12 +94,12 @@
     {
       "category": "中国供应链",
       "date": "2026-11-27",
-      "source": "The Courier-Journal",
-      "title": "Five Reputable One-Stop Steel Procurement Platforms in China 2026: Advancing Global Supply Chain Integration - The Courier-Journal",
+      "source": "Canton Repository",
+      "title": "Five Reputable One-Stop Steel Procurement Platforms in China 2026: Advancing Global Supply Chain Integration - Canton Repository",
       "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
       "status": "待核验",
       "stage": "中国供应链",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeVZnRHpVc3owcFdEZXdSNFJtYTktRHlkQXBWWmRZdk1Jb2JDZ1l1N3NUSl9BMDVtQ2FOYjB3RDVpMDJFSmtTbURxZ2o3UXViNEpvVWRLT2YxWVlvOXRaUE5jbHNQTEVwUG4wUWxCWEllWHh4dTA1MFN4eEtpQWFUZ1JpamhCa3lIZHRoZGM4NHNYY2V3VDk2UHRSTnV3UnphcmRxRUhEUng4NjMySTg1aFpXVERUTTNqS05COGVybXh4bV9uUVd4dXpGZnBSU2hfSm50SDlIOFRHV2loZVdFOVA0ZWdkT09iOUNETW91R085aWd4SEVlb0szRQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVEx1ZWlNVHQxQmJyZnpFeE1GTFdhenVmUDk4QVpfVk5lWVdjZG0yTDJDWWhTV0FaSHo1UXNlUGxmdXZBWU15aUR6WU1HU1lUQkhPUG1HS29YbktOdDFuLWNoeUFRaTNUUHZiMlNYSVlOT3duT2ZjVDdKZWZya2NvcWNmUElJWWttMmxJYnBOdmhBckp3eWJ2ZVJjRjJoUVdUeU0xeXVzQVhmUlBzam1nTzZPZVZaR1BqWHlQcF93UkFFcExxRllRX0JhOW12Y3dXWEg2TW54ZVR6dXN1aGJCSWhpZ29LZFVxZXZJTWVWX3BoZUk?oc=5"
     },
     {
       "category": "物流视角",
@@ -190,16 +200,6 @@
       "status": "待核验",
       "stage": "汽车供应链",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVUVjM2xxT0Noa0ZwVGM1Ty1Wa0dDaDVNZkVIanV4QnV5UFExemU3UVQ0NS1KVnFBQ0JkUFV0V2tQMXlmWUI3M3NjTWlKRkNpYWoxcDNxTmJMUmh0V0dDaFlnTER6dFBrb0RRcnFIeThhMEhHSTBRX3R5NjFlU1JNZjh4VzMyUkZuamZRMjcyZ1VmMFJOaldhTFZEdDM0TlNzdWppRThfZUw5bGY4SEtla24yU3ZSV3c5RlHSAb8BQVVfeXFMT24zbW1BbVMzeUdmUVd1SS1KNWs3MlZQUlJzXzhtOWZ0d3IxS004WTAyM3JVSWU4Q1AwZHhwS1Zqd1pCZzU0RUJUMm16VHF0cDF0R0J5MGQ5S1BzemJGb3d5RFE1UEZneFoxTmlSbEdqMlJhTzN4cGRQd0MxMzRaZ3htcjNhYkNpRWxCQ3BYMWZ6ZHFRZDFTWU00TXBHeEFfZ2NEU29TX0hDTWhoTjZZRlAxQk9aYUVvU1FqSzhKalk?oc=5"
-    },
-    {
-      "category": "汽车供应链",
-      "date": "2026-11-10",
-      "source": "Nature",
-      "title": "Electric vehicle battery materials supply disruptions can be mitigated with chemistry changes and recycling - Nature",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "汽车供应链",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IMHV3ckoyQ3ZhT2NFaWVnUjFiaXVqeWNpbDBwYmFVMUY4Q05pSThfd3lVeS1hSVBzYkJua0Vka1h2WlFwOW5QUHZxVFZLa0RmLXgzcXA4X3pyTkhqMm5V?oc=5"
     }
   ]
 }
