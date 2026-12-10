@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-09T07:32+00:00",
+  "updatedAt": "2026-12-10T11:09+00:00",
   "items": [
-    {
-      "category": "能源与原材料",
-      "date": "2026-12-08",
-      "source": "Benchmark Source",
-      "title": "Lithium’s Next Demand Wave: BESS, Datacentres and the Supply Challenge - Benchmark Source",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "原材料",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWll6RDdaeGFhXzcyaXVleThmbmN2OVI0bHhnNEt1ZkNreFlkWHRydVBCVlZuUFdoaDhxZTlXM0VpVV9NMFZvM3RteHRGejFUMjhxUHNrSUM5MFlXdlpLMTBxNDVpQllaZXlTd09oU0owLVAzQVE0UFAwd01DZVdHTXJRaGgtNHJWeEo3YTljM3oxeDBjT2pzTkpWRHdKMGdKcWE5NExITjJfVDJuR1c5d0dhV2ZUYnFi?oc=5"
-    },
     {
       "category": "供应链视角",
       "date": "2026-12-08",
@@ -52,16 +42,6 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcmJrdF9PUDEtNVllakpfYzhOcmtSUk9hZGotY0VaR3oyMlpoTFpRb3NIZE5WcHhzZFJiMEdNQlJ5MC0yR3lxa0VHR0FndUlOYXJ5RjdsUUQ3bER1NzFBRkNTeXBsWDVaYmNMSVFzdC1LXzRUT3NVekg1TzN3dUQ4bkFYRU9wSXB1VHVGUnB1aF9EMDNzMExkeHJHZThPQS0yQ2ZRTjBjZGtqQ1NHTUFqX1BCZi1VdjAxNEJ1NEs2cEJyZ3hSNzY0ZVdDclpwZw?oc=5"
     },
     {
-      "category": "科技供应链",
-      "date": "2026-12-04",
-      "source": "DQ",
-      "title": "Beyond chip manufacturing: Why India’s technology supply chain needs stronger distribution ecosystem? - DQ",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "科技供应链",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQalpQMTVTSDNSOS01alBUazZvaDQ1R0ducXBEN3lJazVjSFV1VUo3aWdJNWcwNXJEWENXZW9WVkZpQjJDWHFUWmNsZi1OZlhERUM2TWl0UUgxazJOejJpMmFSbWFUU2NIRnhPSGFTNG9QeVhrWTV1NXNIeXRtUnZrWmVaOWJuekptdVFXcFRTZjR6TmFaMTRrSFpZWFdMUG44WnhSREhlYTNKRjRGRnkxSnFIc2dWZDBUUWZSbEVxd1ItaUNaZXBUVUYtU213NFVzVWF4YUVrUHZCVHFzT1pF0gHfAUFVX3lxTFBqWlAxNVNIM1I5LTVqUFRrNm9oNDVHR25xcEQ3eUlrNWNIVXVVSjdpZ0k1ZzA1ckRYQ1dlb1ZWRmlCMkNYcVRaY2xmLU5mWERFQzZNaXRRSDFrMk56MmkyYVJtYVRTY0hGeE9IYVM0b1B5WGtZNXU1c0h5dG1SdmtaZVo5Ym56Sm11UVdwVFNmNHpOYVoxNGtIWllYV0xQbjhaeFJESGVhM0pGNEZGeTFKcUhzZ1ZkMFRRZlJsRXF3Ui1pQ1plcFRVRi1TbXc0VXNVYXhhRWtQdkJUcXNPWkU?oc=5"
-    },
-    {
       "category": "供应商视角",
       "date": "2026-12-03",
       "source": "Shopify",
@@ -80,16 +60,6 @@
       "status": "待核验",
       "stage": "时尚供应链",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSHRXanVTUXQxdDlaNk1lWGo3Rm1VLUk2UkZLcXhGYnN4bjNDaXZJMFdJb0ZvM2ptOFZHNU5aWHlVWXlUSG54TE9rSGhCLUlPTVFJTWZ2RjhCT1ZnN28ySkFpQkE2eklLbTlwTjNoYjFkUWRFZy1RU0JSb1J3VXBpR3NFM3I5SXkzS1lF?oc=5"
-    },
-    {
-      "category": "时尚供应链",
-      "date": "2026-11-30",
-      "source": "McKinsey & Company",
-      "title": "State of Fashion 2027: Designing the next wave of growth - McKinsey & Company",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "时尚供应链",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndVBlLTlsYy1uTjJ3eWhmWXRPcHYyckpRM0hHMnJieUR0UnF5UGNjczZOTDNuTVI2Z3lIUEZpektKamtkdXEyY204dVlJQ09wVGpkTG5kM1ZibVpzNXU4MXNZSmxRZkpFYjUxQlJsdjVhNTFoTV9QREZodWU?oc=5"
     },
     {
       "category": "中国供应链",
@@ -152,16 +122,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcU9wUmUxVU5nVmhOUS1FQWc5S0xsem1LLTJJeFM1UXk3a1lIeFNlbU4yX2c4ODYwb3B4MW12bGRsOUpYWU5mbms5TUZIVkRQcEZUQl96emxWZ09fcElTdmVuNHNEclNIUGNlZHdLUGtNUTRoRENRbUNrMHZ3VDhTQ185WDBMTzdpUnZzNVJUNjZRbHdqVE9QNkc4MENRaDBR?oc=5"
     },
     {
-      "category": "汽车供应链",
-      "date": "2026-11-20",
-      "source": "Automotive News",
-      "title": "China batteries vs. foreign oil: The U.S. energy dilemma and the auto industry - Automotive News",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "汽车供应链",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTE5FV0ZWNlI1R2RRUFVSc1BkLXlrdXZJN2Nha1I1TWlWd2l0RllzVjdKUi1rWXNpc1ZENFpZQW5mQ1hxczB3N1dnSVhSX2VKN1BnNVhpWHFybHhocjc5OFhrc3ZVUGFoQm01cGt6TFI3dXJscUxRRVBncFA2cFZQM2YydzF4NzEtcUFZ?oc=5"
-    },
-    {
       "category": "供应链视角",
       "date": "2026-11-19",
       "source": "Kean University",
@@ -195,11 +155,51 @@
       "category": "汽车供应链",
       "date": "2026-11-11",
       "source": "Automotive IQ",
-      "title": "Top 5 Electric Vehicle Battery Manufacturers in the World | Automotive IQ - Automotive IQ",
+      "title": "Top 5 Electric Vehicle Battery Manufacturers in the World - Automotive IQ",
       "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
       "status": "待核验",
       "stage": "汽车供应链",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVUVjM2xxT0Noa0ZwVGM1Ty1Wa0dDaDVNZkVIanV4QnV5UFExemU3UVQ0NS1KVnFBQ0JkUFV0V2tQMXlmWUI3M3NjTWlKRkNpYWoxcDNxTmJMUmh0V0dDaFlnTER6dFBrb0RRcnFIeThhMEhHSTBRX3R5NjFlU1JNZjh4VzMyUkZuamZRMjcyZ1VmMFJOaldhTFZEdDM0TlNzdWppRThfZUw5bGY4SEtla24yU3ZSV3c5RlHSAb8BQVVfeXFMT24zbW1BbVMzeUdmUVd1SS1KNWs3MlZQUlJzXzhtOWZ0d3IxS004WTAyM3JVSWU4Q1AwZHhwS1Zqd1pCZzU0RUJUMm16VHF0cDF0R0J5MGQ5S1BzemJGb3d5RFE1UEZneFoxTmlSbEdqMlJhTzN4cGRQd0MxMzRaZ3htcjNhYkNpRWxCQ3BYMWZ6ZHFRZDFTWU00TXBHeEFfZ2NEU29TX0hDTWhoTjZZRlAxQk9aYUVvU1FqSzhKalk?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVUVjM2xxT0Noa0ZwVGM1Ty1Wa0dDaDVNZkVIanV4QnV5UFExemU3UVQ0NS1KVnFBQ0JkUFV0V2tQMXlmWUI3M3NjTWlKRkNpYWoxcDNxTmJMUmh0V0dDaFlnTER6dFBrb0RRcnFIeThhMEhHSTBRX3R5NjFlU1JNZjh4VzMyUkZuamZRMjcyZ1VmMFJOaldhTFZEdDM0TlNzdWppRThfZUw5bGY4SEtla24yU3ZSV3c5RlE?oc=5"
+    },
+    {
+      "category": "汽车供应链",
+      "date": "2026-11-10",
+      "source": "Nature",
+      "title": "Electric vehicle battery materials supply disruptions can be mitigated with chemistry changes and recycling - Nature",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "汽车供应链",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IMHV3ckoyQ3ZhT2NFaWVnUjFiaXVqeWNpbDBwYmFVMUY4Q05pSThfd3lVeS1hSVBzYkJua0Vka1h2WlFwOW5QUHZxVFZLa0RmLXgzcXA4X3pyTkhqMm5V?oc=5"
+    },
+    {
+      "category": "科技供应链",
+      "date": "2026-11-06",
+      "source": "Global Trade Magazine",
+      "title": "How Global Semiconductor Supply Chains Are Reshaping Electronics Manufacturing - Global Trade Magazine",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "科技供应链",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkxCRkVHVlE2eXNfbjlZZDVtZXlZSHRPVnRKZVBhOHMwTHpseXZzMmlOVEltS2hGNGtHdmdVVFlqdmRTX0JvY1BrejJyalR2MkltOFFCRGxhWFByZXQxc3Jzd1lZMTdSLUE2OTBnMDFSb1czTWZmT1IzNUVUUDBKSi1OZGFJdlJBWVNub0UwLTJWNXN6WExSTjZZWjFwVWJWcy13X3dMVUlBQ3E4V0w0?oc=5"
+    },
+    {
+      "category": "供应商视角",
+      "date": "2026-11-04",
+      "source": "Procurement Magazine",
+      "title": "Top 10: Procurement Leaders in Manufacturing - Procurement Magazine",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "供应商",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUVpzUkI0WmZ5RlNvSEJKLVU2aVgwWVgtZkJSVnVuZXRTWmxkMGFuNFFlZUNrcVFBTEFBOXk0bWZrVmJLSzJwdTRoZ21PUjB2aEZ6Z25sRUNsaFg5angzaUNBbFd3c2xLR2FDUXkycUhyY2FaTEdxMjlhSDZZYVpEZ2Vn?oc=5"
+    },
+    {
+      "category": "区域供应链",
+      "date": "2026-11-04",
+      "source": "South China Morning Post",
+      "title": "Vietnam edges ahead of Indonesia on per-person GDP. Is Thailand next? - South China Morning Post",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "区域供应链",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZW11cFk2b2JBN0pYdkpKaVVVdE0zRnZnOVgwb2tnMngtSmJDQXpvaEU1d1g4eDZjdGlnLVVXNE5lTXh0SGRUQ3htZWJtemRnTnktLUtHeVpwSm1ZUExVcGRQMm44RTRldk1Ba1V2NE9pejVRZlhJTGJGUWJSUlNSbGNVUk1GOHoxSHRRTVVoTDBiS2hoSHN0WDJNalh4a2c3MVFSQmYtN1A4Z2RhOHfSAa4BQVVfeXFMTThia0lIN2JkeFg1Zk9NOFJmSklLcGk1RVJKSVlwUmNqVkk0dHQ3RWR2RUhXaExRRkJmZmJjNXRPRURlN25HQ0pMU1R2eTFyNERWRXRRNzhKQ25qSVBBbWV3YmdQdTcwbGZpamZ1Z2N2SzVqbDNBMmVRNEdhVjhGU1RvSzhxRHR0RDJfdzBIeHloQlNDVTVJSXZnUDc1TGRxdVdtT2tEQUdBTGJfZ3Bn?oc=5"
     }
   ]
 }
