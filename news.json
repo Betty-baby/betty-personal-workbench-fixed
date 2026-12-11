@@ -1,15 +1,45 @@
 {
-  "updatedAt": "2026-12-10T11:09+00:00",
+  "updatedAt": "2026-12-11T11:57+00:00",
   "items": [
     {
-      "category": "供应链视角",
-      "date": "2026-12-08",
-      "source": "thenational.co.za",
-      "title": "Supply-chain disruption creates opportunity for African manufacturers - thenational.co.za",
+      "category": "区域供应链",
+      "date": "2026-12-11",
+      "source": "GeneOnline",
+      "title": "The Next MedTech Supply Chain Could Be Built in Southeast Asia - GeneOnline",
       "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
       "status": "待核验",
-      "stage": "供应链",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWUw1ZlRmR29RNXJNQVhMWmM5eU5fX2lLVEhRdXZ6Q2d4N2xwM0lQdzJWS01qbmNONXpKXzZsaERrTU82bHZzZ0xOemJkY1lQWUp0RDl3a1ZvalhBeFNMeUJnZ0kyQzJ6cVB3akhkY0FYbzdVejRQbndTOUh3Mlk3QTRrWm0zc1pPMUhPcWlsSGZiZW5mOWwtc0ZIQUtyb3FObUNOWmdsSmdfRDQ?oc=5"
+      "stage": "区域供应链",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMXl3U21kbWZEU3U1MXpkOVRHS0hKWG03V056OVBBWnlmV3RsdldEVUxDODJTdWVUT1JPcTdKSDkyb1lVWW5pWFVzTi1kdVI3ZWFfNC1sNHZzTEE4RE5SMVJWeDVuY3VpMWJGSko2T1NlZnE3bVpNVWdVNC05LUNldFNlby1oTFVKbDRZZ3psbmRKcVVJ?oc=5"
+    },
+    {
+      "category": "科技供应链",
+      "date": "2026-12-10",
+      "source": "Spherical Insights",
+      "title": "China's Semiconductor Exports Surged 112.1% - Spherical Insights",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "科技供应链",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQT1dxdmx5dVJZNXBRQWxHMkVtRXgtdmxTTmY0RUl1dzBKcjY0M1hCeHpwcVNKWWxNdTZFdUhhVnpJNk53ZHJyeFc5VVhoa3JWVlJCZXU1eGlzWE5GbVotWGR5bTFQRzJtekp5YUUzZVdiT01WVFVWMllpaWhQdkx3RjQzamt1RHNaM1Uxd2VLQUFtRk5oRFROcFMzcmdLSW81eXNYLUdXdVBYbEpTelcxb1lob3FXaDZreXBlTXB1Z3hFaE9CMWs2c3BhQTRSeF9Nb1lDc3FFVHozdU9ocDlyX1duaWpXV3M?oc=5"
+    },
+    {
+      "category": "科技供应链",
+      "date": "2026-12-10",
+      "source": "ANI News",
+      "title": "Vaishnaw asks Japan's Dai Nippon Printing to explore semiconductor photomask manufacturing in India - ANI News",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "科技供应链",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbFNUeGMtY05ZdWN6Y2dGTUlWcEFpczlvdkdBV09sLU5GQVREMXNGcE9UUjFGZWNvblkwVXpxUEttcVZvUHVxR2NXMmtwMGw1S2gwemdndERsNktYZ0xVUFB6VGhjMlNlR21xODNCcE5ORURESTVCZFRPNUt3eFNvWmZpMUpGTmlXOEFvVHd0clFOR05BWnlianBkUHZ5M096UWRQREZ6WnljOFZ1TXJ4Y2hkS3JJUFhqSzlvU0w2TlpJdi1LdjFkTVBxNGZkVDZBekpHTkxrdWgwU01sZ0pqWkUyamo?oc=5"
+    },
+    {
+      "category": "能源与原材料",
+      "date": "2026-12-08",
+      "source": "Benchmark Source",
+      "title": "Lithium’s Next Demand Wave: BESS, Datacentres and the Supply Challenge - Benchmark Source",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "原材料",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWll6RDdaeGFhXzcyaXVleThmbmN2OVI0bHhnNEt1ZkNreFlkWHRydVBCVlZuUFdoaDhxZTlXM0VpVV9NMFZvM3RteHRGejFUMjhxUHNrSUM5MFlXdlpLMTBxNDVpQllaZXlTd09oU0owLVAzQVE0UFAwd01DZVdHTXJRaGgtNHJWeEo3YTljM3oxeDBjT2pzTkpWRHdKMGdKcWE5NExITjJfVDJuR1c5d0dhV2ZUYnFi?oc=5"
     },
     {
       "category": "汽车供应链",
@@ -92,16 +122,6 @@
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOakdGSXJJZVdmUFBmbUZmWjI0VmtlQjhGMTlpY1d3eDhwZkdaV0dzdUdOQ3BJRWp4VEIyWG1PdHl2TTNhTDg5UkhJNW41Z3NzWkdYMWpVdkk2cmVFU1F6c3lvSFU4NnFwck1IX3Zmdkw5c0paUEkzelNXSGxaeWtsejhERjYwNlEybEZqVE4zQW1GNXVfOWRYWC1laC14eU1HRFBSUEtSYnI3bF95Y1JIYTdsWXRTcll0RXZ0MmljUjBwUXNJUzk5bUlkbEVvcW43eDJERzNrbVU2Q2c?oc=5"
     },
     {
-      "category": "汽车供应链",
-      "date": "2026-11-23",
-      "source": "Inspenet",
-      "title": "The Impact of Electric Vehicles on Transportation - Inspenet",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "汽车供应链",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZks2UGlHZVZpcnkzZXYxbG9yNjJDUEJlekd3cmwzZ0p6TDZCdC14X1BvVWJ0Q3BaM21wZEgwanY5Vkk1TnBMTzdwSzI5NENfeGNENDhiaWxJN2JFbWhpWHE2X3FzaUNZN2wzenNkY2NNWUgwUTRxN1c0dkZLZmVIYWVFTlBqdWhHb3lxNjRIVmlkc0pSYTNDcjVDczRtWS1ES3JIVzVaZ2NpVW1FSml2TElzWFpWck9NdkdWTlRsUGwzbWtFQ1VzS1Z4MWRwZ1NkenVUdVJfMmo3cUN6ZnZQQ2x0VXVxZ2c?oc=5"
-    },
-    {
       "category": "时尚供应链",
       "date": "2026-11-23",
       "source": "Fortune Business Insights",
@@ -110,6 +130,16 @@
       "status": "待核验",
       "stage": "时尚供应链",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10ZGllZmF6c0hVN3NKUllOVHFYVzl3OGJjY21VSm0zMU5EOVdkOWZmRlVVRU9QbDRTdWdsQjlkbVEtb1R0Zkh5bFY3YmpmWTFOTGdmUWplZlcwSVFqVGFrTFlWbHRWYWdoWnJ0UzR3?oc=5"
+    },
+    {
+      "category": "汽车供应链",
+      "date": "2026-11-20",
+      "source": "Automotive News",
+      "title": "China batteries vs. foreign oil: The U.S. energy dilemma and the auto industry - Automotive News",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "汽车供应链",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTE5FV0ZWNlI1R2RRUFVSc1BkLXlrdXZJN2Nha1I1TWlWd2l0RllzVjdKUi1rWXNpc1ZENFpZQW5mQ1hxczB3N1dnSVhSX2VKN1BnNVhpWHFybHhocjc5OFhrc3ZVUGFoQm01cGt6TFI3dXJscUxRRVBncFA2cFZQM2YydzF4NzEtcUFZ?oc=5"
     },
     {
       "category": "汽车供应链",
@@ -142,16 +172,6 @@
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUEtHRHlxdzNKUWFhYVhvc0hNc2l1N2o0SS13YWFScjhUWTE0NkpCNU9HRHBfRmRhdWtOQUZSZXdmbWdiNlByRGp5RGZtbExXanBJbUJNZlY1dWpMYk9yektrbnpEb2s2b0V2S2RzSXQ0Rjh1a2RMV2ljM1lJT19Ga3A1YkhoM0hzTnUwMDlvRVN1eHNlaHhXVXVfa2xld010bjNxaHlUU3Z1X1NGYmRLQUkyLUx5NmJmUWlMUW5WV2V1S3VycTFJdTlZMHEwZl9UdGRzbm9Mc1k5WDRnTzg1bURJSUFGYWc4UXNkWFQ2ZW01dmlT?oc=5"
     },
     {
-      "category": "贸易与政策",
-      "date": "2026-11-12",
-      "source": "Sandler, Travis & Rosenberg, P.A.",
-      "title": "Excess Capacity Tariffs: Will They or Won’t They? Part 2 - Sandler, Travis & Rosenberg, P.A.",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "贸易与政策",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjNDTVFrbzhRZ3BoRTVoaVprYzQ3VHc2Rm1WTGRTRDd0dm95clp5SktZSXBQNkF5NzdjMVFEaUJXM1VmZVotSHlRUUVBVE9WU2l0RHphQ0EzUl94Y1FrdV9RMUlsWEx4U0dBWHROTGtEMzRhdkdOMUY5NDA4SWhBeFQxb214Sl9NRVdfOWtybmNnTnF0ZGpuMnZNRlgwMFdzYWxydWUtVDRFRnNCN0VyLVV2N0NHZG5SNmlOb3MtM3hVOFk?oc=5"
-    },
-    {
       "category": "汽车供应链",
       "date": "2026-11-11",
       "source": "Automotive IQ",
@@ -180,26 +200,6 @@
       "status": "待核验",
       "stage": "科技供应链",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkxCRkVHVlE2eXNfbjlZZDVtZXlZSHRPVnRKZVBhOHMwTHpseXZzMmlOVEltS2hGNGtHdmdVVFlqdmRTX0JvY1BrejJyalR2MkltOFFCRGxhWFByZXQxc3Jzd1lZMTdSLUE2OTBnMDFSb1czTWZmT1IzNUVUUDBKSi1OZGFJdlJBWVNub0UwLTJWNXN6WExSTjZZWjFwVWJWcy13X3dMVUlBQ3E4V0w0?oc=5"
-    },
-    {
-      "category": "供应商视角",
-      "date": "2026-11-04",
-      "source": "Procurement Magazine",
-      "title": "Top 10: Procurement Leaders in Manufacturing - Procurement Magazine",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "供应商",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUVpzUkI0WmZ5RlNvSEJKLVU2aVgwWVgtZkJSVnVuZXRTWmxkMGFuNFFlZUNrcVFBTEFBOXk0bWZrVmJLSzJwdTRoZ21PUjB2aEZ6Z25sRUNsaFg5angzaUNBbFd3c2xLR2FDUXkycUhyY2FaTEdxMjlhSDZZYVpEZ2Vn?oc=5"
-    },
-    {
-      "category": "区域供应链",
-      "date": "2026-11-04",
-      "source": "South China Morning Post",
-      "title": "Vietnam edges ahead of Indonesia on per-person GDP. Is Thailand next? - South China Morning Post",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "区域供应链",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZW11cFk2b2JBN0pYdkpKaVVVdE0zRnZnOVgwb2tnMngtSmJDQXpvaEU1d1g4eDZjdGlnLVVXNE5lTXh0SGRUQ3htZWJtemRnTnktLUtHeVpwSm1ZUExVcGRQMm44RTRldk1Ba1V2NE9pejVRZlhJTGJGUWJSUlNSbGNVUk1GOHoxSHRRTVVoTDBiS2hoSHN0WDJNalh4a2c3MVFSQmYtN1A4Z2RhOHfSAa4BQVVfeXFMTThia0lIN2JkeFg1Zk9NOFJmSklLcGk1RVJKSVlwUmNqVkk0dHQ3RWR2RUhXaExRRkJmZmJjNXRPRURlN25HQ0pMU1R2eTFyNERWRXRRNzhKQ25qSVBBbWV3YmdQdTcwbGZpamZ1Z2N2SzVqbDNBMmVRNEdhVjhGU1RvSzhxRHR0RDJfdzBIeHloQlNDVTVJSXZnUDc1TGRxdVdtT2tEQUdBTGJfZ3Bn?oc=5"
     }
   ]
 }
