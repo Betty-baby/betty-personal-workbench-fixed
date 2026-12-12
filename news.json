@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-11T11:57+00:00",
+  "updatedAt": "2026-12-12T12:13+00:00",
   "items": [
-    {
-      "category": "区域供应链",
-      "date": "2026-12-11",
-      "source": "GeneOnline",
-      "title": "The Next MedTech Supply Chain Could Be Built in Southeast Asia - GeneOnline",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "区域供应链",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMXl3U21kbWZEU3U1MXpkOVRHS0hKWG03V056OVBBWnlmV3RsdldEVUxDODJTdWVUT1JPcTdKSDkyb1lVWW5pWFVzTi1kdVI3ZWFfNC1sNHZzTEE4RE5SMVJWeDVuY3VpMWJGSko2T1NlZnE3bVpNVWdVNC05LUNldFNlby1oTFVKbDRZZ3psbmRKcVVJ?oc=5"
-    },
     {
       "category": "科技供应链",
       "date": "2026-12-10",
@@ -62,16 +52,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjA1R3VoZTJJUjJSNUxhQzdPcUwwVEI3TlotcHp2dVpfSTI2WGJTTjlFSkJ4R00zak9ONXhyUWk0U2JudFFjbHpEcjF4MU12SlEwVjRURThkdzg3N1NZeTgzUFppcERnblpTYlNJamVyemVCdjJQR254NjFrUzg1ckxFMFcxQ1JSQkZIT0ZCREpEdmljMml6Y1Y3WUZaSjUwU0doOE95QllrdnY0c3JkaXdZM2R2NkdqQ2RJSDUza2RIUUpXRXhJaEpCVW0yczU3WjR1UktR?oc=5"
     },
     {
-      "category": "中国供应链",
-      "date": "2026-12-06",
-      "source": "Logistics Viewpoints",
-      "title": "China Is Exporting Its Economic Imbalance—and Global Supply Chains Are Absorbing the Risk - Logistics Viewpoints",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "中国供应链",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcmJrdF9PUDEtNVllakpfYzhOcmtSUk9hZGotY0VaR3oyMlpoTFpRb3NIZE5WcHhzZFJiMEdNQlJ5MC0yR3lxa0VHR0FndUlOYXJ5RjdsUUQ3bER1NzFBRkNTeXBsWDVaYmNMSVFzdC1LXzRUT3NVekg1TzN3dUQ4bkFYRU9wSXB1VHVGUnB1aF9EMDNzMExkeHJHZThPQS0yQ2ZRTjBjZGtqQ1NHTUFqX1BCZi1VdjAxNEJ1NEs2cEJyZ3hSNzY0ZVdDclpwZw?oc=5"
-    },
-    {
       "category": "供应商视角",
       "date": "2026-12-03",
       "source": "Shopify",
@@ -92,14 +72,24 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSHRXanVTUXQxdDlaNk1lWGo3Rm1VLUk2UkZLcXhGYnN4bjNDaXZJMFdJb0ZvM2ptOFZHNU5aWHlVWXlUSG54TE9rSGhCLUlPTVFJTWZ2RjhCT1ZnN28ySkFpQkE2eklLbTlwTjNoYjFkUWRFZy1RU0JSb1J3VXBpR3NFM3I5SXkzS1lF?oc=5"
     },
     {
+      "category": "时尚供应链",
+      "date": "2026-11-30",
+      "source": "McKinsey & Company",
+      "title": "State of Fashion 2027: Designing the next wave of growth - McKinsey & Company",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "时尚供应链",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndVBlLTlsYy1uTjJ3eWhmWXRPcHYyckpRM0hHMnJieUR0UnF5UGNjczZOTDNuTVI2Z3lIUEZpektKamtkdXEyY204dVlJQ09wVGpkTG5kM1ZibVpzNXU4MXNZSmxRZkpFYjUxQlJsdjVhNTFoTV9QREZodWU?oc=5"
+    },
+    {
       "category": "中国供应链",
       "date": "2026-11-27",
-      "source": "Canton Repository",
-      "title": "Five Reputable One-Stop Steel Procurement Platforms in China 2026: Advancing Global Supply Chain Integration - Canton Repository",
+      "source": "The Des Moines Register",
+      "title": "Five Reputable One-Stop Steel Procurement Platforms in China 2026: Advancing Global Supply Chain Integration - The Des Moines Register",
       "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
       "status": "待核验",
       "stage": "中国供应链",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVEx1ZWlNVHQxQmJyZnpFeE1GTFdhenVmUDk4QVpfVk5lWVdjZG0yTDJDWWhTV0FaSHo1UXNlUGxmdXZBWU15aUR6WU1HU1lUQkhPUG1HS29YbktOdDFuLWNoeUFRaTNUUHZiMlNYSVlOT3duT2ZjVDdKZWZya2NvcWNmUElJWWttMmxJYnBOdmhBckp3eWJ2ZVJjRjJoUVdUeU0xeXVzQVhmUlBzam1nTzZPZVZaR1BqWHlQcF93UkFFcExxRllRX0JhOW12Y3dXWEg2TW54ZVR6dXN1aGJCSWhpZ29LZFVxZXZJTWVWX3BoZUk?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcERjakJwa1F3Z1VkZmZFanczYmFkbmk4Uksxdk1zMkNBaXVXTTlyUHM1YTJWUWRVQUgwbnQzWkxZaDVQd0w4V1ZHV0JIdmxHU2lfc2owdjRZTmt6TmJWcFMtYlp2cjNMTlNtR2J1cllLOEhlc2VsRnRzbkZGWnFoZExZZmN3cUlPRTMwbkprX2NqVGFWNm5FZUZuWl8zdHpIcUxObHI4QnVPU1lfNzV3ek9WVWotSkd1NjgzMG5Mc3FNOEUxWnFqbDJwS0ZDcV9EenB0SU0xeDJHcFA0dVh1VDlvekNIRzNmbWZ5dVlWUXBQalhPdEI2Uloza2l6Zw?oc=5"
     },
     {
       "category": "物流视角",
@@ -172,6 +162,16 @@
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUEtHRHlxdzNKUWFhYVhvc0hNc2l1N2o0SS13YWFScjhUWTE0NkpCNU9HRHBfRmRhdWtOQUZSZXdmbWdiNlByRGp5RGZtbExXanBJbUJNZlY1dWpMYk9yektrbnpEb2s2b0V2S2RzSXQ0Rjh1a2RMV2ljM1lJT19Ga3A1YkhoM0hzTnUwMDlvRVN1eHNlaHhXVXVfa2xld010bjNxaHlUU3Z1X1NGYmRLQUkyLUx5NmJmUWlMUW5WV2V1S3VycTFJdTlZMHEwZl9UdGRzbm9Mc1k5WDRnTzg1bURJSUFGYWc4UXNkWFQ2ZW01dmlT?oc=5"
     },
     {
+      "category": "贸易与政策",
+      "date": "2026-11-12",
+      "source": "Sandler, Travis & Rosenberg, P.A.",
+      "title": "Excess Capacity Tariffs: Will They or Won’t They? Part 2 - Sandler, Travis & Rosenberg, P.A.",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "贸易与政策",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjNDTVFrbzhRZ3BoRTVoaVprYzQ3VHc2Rm1WTGRTRDd0dm95clp5SktZSXBQNkF5NzdjMVFEaUJXM1VmZVotSHlRUUVBVE9WU2l0RHphQ0EzUl94Y1FrdV9RMUlsWEx4U0dBWHROTGtEMzRhdkdOMUY5NDA4SWhBeFQxb214Sl9NRVdfOWtybmNnTnF0ZGpuMnZNRlgwMFdzYWxydWUtVDRFRnNCN0VyLVV2N0NHZG5SNmlOb3MtM3hVOFk?oc=5"
+    },
+    {
       "category": "汽车供应链",
       "date": "2026-11-11",
       "source": "Automotive IQ",
@@ -192,14 +192,14 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IMHV3ckoyQ3ZhT2NFaWVnUjFiaXVqeWNpbDBwYmFVMUY4Q05pSThfd3lVeS1hSVBzYkJua0Vka1h2WlFwOW5QUHZxVFZLa0RmLXgzcXA4X3pyTkhqMm5V?oc=5"
     },
     {
-      "category": "科技供应链",
-      "date": "2026-11-06",
-      "source": "Global Trade Magazine",
-      "title": "How Global Semiconductor Supply Chains Are Reshaping Electronics Manufacturing - Global Trade Magazine",
+      "category": "供应链视角",
+      "date": "2026-11-04",
+      "source": "SupplyChainBrain",
+      "title": "Procurement Leaders Say AI and Digital Fluency Will Be Most Needed Skill in 2030 - SupplyChainBrain",
       "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
       "status": "待核验",
-      "stage": "科技供应链",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkxCRkVHVlE2eXNfbjlZZDVtZXlZSHRPVnRKZVBhOHMwTHpseXZzMmlOVEltS2hGNGtHdmdVVFlqdmRTX0JvY1BrejJyalR2MkltOFFCRGxhWFByZXQxc3Jzd1lZMTdSLUE2OTBnMDFSb1czTWZmT1IzNUVUUDBKSi1OZGFJdlJBWVNub0UwLTJWNXN6WExSTjZZWjFwVWJWcy13X3dMVUlBQ3E4V0w0?oc=5"
+      "stage": "供应链",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeEVDSGxXT0p6Z3A2QjRYUVlPWEhRbXlIWWhNbzB1cGlIUkRxUzJXazlvbGxmTUxzU0R4MW1YXzR0NjR5QWZLZ01QOHhXb3M2NlNTV3ByTzgwMnZDMXZYQkV2V0toNkk1N1ZRNVNCVzdjT1JXWGhqWnp3QmxKMzFvSEZISFFHUVh1M0s3cFFsN3EwaXFzQXlVbG1vNTRnekVYVnpzYkdxT2V3U3doZDBMTGFIU01qY3JzTnQtT0t6Wm5Sd055b2dnT1lMZlZfWmhCU2JhVGtERVdPN0Vwc3FpOQ?oc=5"
     }
   ]
 }
