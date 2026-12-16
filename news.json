@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-15T16:32+00:00",
+  "updatedAt": "2026-12-16T10:07+00:00",
   "items": [
+    {
+      "category": "贸易与政策",
+      "date": "2026-12-15",
+      "source": "SupplyChainBrain",
+      "title": "Global Trade, Tariffs, and Cross-Border Agility - SupplyChainBrain",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "贸易与政策",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ0tud25ZOENRTkpKVkdOU3ZwcHJxYXZIY0FhX29HWUJSaHItVEloRjNRUnNrTDRmQUg0UHRaWHRGZjBnZTd4SkZCeHFLbHpfcnQxUS0tckNaaTQ2cDZ2UzBkUDJGbGNDWnV4aGUwYXM0OTBfSnM2N0k0TUFxa211SElmemp2akdtYWFrcjIwRzhZaWR1MzhIRnhvWWlMbEdtVnVkTGM0Y09wb2Fua1V1eFN2bkJzUVVhRHh0Rlo5MmI?oc=5"
+    },
     {
       "category": "能源与原材料",
       "date": "2026-12-14",
@@ -52,6 +62,16 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjA1R3VoZTJJUjJSNUxhQzdPcUwwVEI3TlotcHp2dVpfSTI2WGJTTjlFSkJ4R00zak9ONXhyUWk0U2JudFFjbHpEcjF4MU12SlEwVjRURThkdzg3N1NZeTgzUFppcERnblpTYlNJamVyemVCdjJQR254NjFrUzg1ckxFMFcxQ1JSQkZIT0ZCREpEdmljMml6Y1Y3WUZaSjUwU0doOE95QllrdnY0c3JkaXdZM2R2NkdqQ2RJSDUza2RIUUpXRXhJaEpCVW0yczU3WjR1UktR?oc=5"
     },
     {
+      "category": "供应商视角",
+      "date": "2026-12-03",
+      "source": "Shopify",
+      "title": "Supply Chain Management: A Simple Guide (2026) - Shopify",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "供应商",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3VWNnenNXdk9LTDRadHZzUWhtRFRoeWN4aExaTUwta1ZfemFrZ3VOQnhVRktzVmYtb2lCZVF4YmZEcUFWZF9TZkpVdjBYSjFPS2o4Z1QtNVBETm5yWFI1TnF6NHVzUQ?oc=5"
+    },
+    {
       "category": "中国供应链",
       "date": "2026-12-01",
       "source": "Supply Chain Management Review",
@@ -60,6 +80,26 @@
       "status": "待核验",
       "stage": "中国供应链",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWXl5cG5IMmFCREVUTUg3RnFYX09qSGlPZ0pKTUM4UG1tSWRhNzdkVW9DOGVKekw1dm0tblF1aGtBR2VjZ2l0TVQ5ZkdSSE1rc3Nfd20yODFYRUFEQXYzUWNtQUN0OFJJelc5YTV1b1hNdnFYbVd5ZzVvRW42V3g1b1U5NzZDTl96SFlQVE9fbG1ENHdIemtxcFoxTXhHVkNFcVhnQWVTNWFkQQ?oc=5"
+    },
+    {
+      "category": "科技供应链",
+      "date": "2026-11-30",
+      "source": "EE Times Asia",
+      "title": "Philippines Targets Higher-Value Roles in Semiconductor Supply Chain - EE Times Asia",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "科技供应链",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV1NEd2YxWTJ2ODd1eGk4bExJSF9XOW1SWW96VklGLWtkSmt2TnFENjE5cEVEV0F3c2NWc3RjUzhHM3VROUJzQXg4VUtpeFlNcEpZSmxzMi1Pczc2VlcwTVpZbnBvcTh1QnZkVDc1OXlLbmh6eWJuam8xLUVCU3dESEUxUW1JNkkyZXVfLVpTSW9NdFVYeVRvcg?oc=5"
+    },
+    {
+      "category": "时尚供应链",
+      "date": "2026-11-30",
+      "source": "Fortune Business Insights",
+      "title": "Apparel Market Size, Share, Future Trends & Forecast, 2034 - Fortune Business Insights",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "时尚供应链",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10ZGllZmF6c0hVN3NKUllOVHFYVzl3OGJjY21VSm0zMU5EOVdkOWZmRlVVRU9QbDRTdWdsQjlkbVEtb1R0Zkh5bFY3YmpmWTFOTGdmUWplZlcwSVFqVGFrTFlWbHRWYWdoWnJ0UzR3?oc=5"
     },
     {
       "category": "时尚供应链",
@@ -100,16 +140,6 @@
       "status": "待核验",
       "stage": "贸易与政策",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOakdGSXJJZVdmUFBmbUZmWjI0VmtlQjhGMTlpY1d3eDhwZkdaV0dzdUdOQ3BJRWp4VEIyWG1PdHl2TTNhTDg5UkhJNW41Z3NzWkdYMWpVdkk2cmVFU1F6c3lvSFU4NnFwck1IX3Zmdkw5c0paUEkzelNXSGxaeWtsejhERjYwNlEybEZqVE4zQW1GNXVfOWRYWC1laC14eU1HRFBSUEtSYnI3bF95Y1JIYTdsWXRTcll0RXZ0MmljUjBwUXNJUzk5bUlkbEVvcW43eDJERzNrbVU2Q2c?oc=5"
-    },
-    {
-      "category": "时尚供应链",
-      "date": "2026-11-23",
-      "source": "Fortune Business Insights",
-      "title": "Apparel Market Size, Share, Future Trends & Forecast, 2034 - Fortune Business Insights",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "时尚供应链",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10ZGllZmF6c0hVN3NKUllOVHFYVzl3OGJjY21VSm0zMU5EOVdkOWZmRlVVRU9QbDRTdWdsQjlkbVEtb1R0Zkh5bFY3YmpmWTFOTGdmUWplZlcwSVFqVGFrTFlWbHRWYWdoWnJ0UzR3?oc=5"
     },
     {
       "category": "汽车供应链",
@@ -170,36 +200,6 @@
       "status": "待核验",
       "stage": "汽车供应链",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVUVjM2xxT0Noa0ZwVGM1Ty1Wa0dDaDVNZkVIanV4QnV5UFExemU3UVQ0NS1KVnFBQ0JkUFV0V2tQMXlmWUI3M3NjTWlKRkNpYWoxcDNxTmJMUmh0V0dDaFlnTER6dFBrb0RRcnFIeThhMEhHSTBRX3R5NjFlU1JNZjh4VzMyUkZuamZRMjcyZ1VmMFJOaldhTFZEdDM0TlNzdWppRThfZUw5bGY4SEtla24yU3ZSV3c5RlHSAb8BQVVfeXFMT24zbW1BbVMzeUdmUVd1SS1KNWs3MlZQUlJzXzhtOWZ0d3IxS004WTAyM3JVSWU4Q1AwZHhwS1Zqd1pCZzU0RUJUMm16VHF0cDF0R0J5MGQ5S1BzemJGb3d5RFE1UEZneFoxTmlSbEdqMlJhTzN4cGRQd0MxMzRaZ3htcjNhYkNpRWxCQ3BYMWZ6ZHFRZDFTWU00TXBHeEFfZ2NEU29TX0hDTWhoTjZZRlAxQk9aYUVvU1FqSzhKalk?oc=5"
-    },
-    {
-      "category": "汽车供应链",
-      "date": "2026-11-10",
-      "source": "Nature",
-      "title": "Electric vehicle battery materials supply disruptions can be mitigated with chemistry changes and recycling - Nature",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "汽车供应链",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IMHV3ckoyQ3ZhT2NFaWVnUjFiaXVqeWNpbDBwYmFVMUY4Q05pSThfd3lVeS1hSVBzYkJua0Vka1h2WlFwOW5QUHZxVFZLa0RmLXgzcXA4X3pyTkhqMm5V?oc=5"
-    },
-    {
-      "category": "供应商视角",
-      "date": "2026-11-04",
-      "source": "Procurement Magazine",
-      "title": "Top 10: Procurement Leaders in Manufacturing - Procurement Magazine",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "供应商",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUVpzUkI0WmZ5RlNvSEJKLVU2aVgwWVgtZkJSVnVuZXRTWmxkMGFuNFFlZUNrcVFBTEFBOXk0bWZrVmJLSzJwdTRoZ21PUjB2aEZ6Z25sRUNsaFg5angzaUNBbFd3c2xLR2FDUXkycUhyY2FaTEdxMjlhSDZZYVpEZ2Vn?oc=5"
-    },
-    {
-      "category": "区域供应链",
-      "date": "2026-11-04",
-      "source": "South China Morning Post",
-      "title": "Vietnam edges ahead of Indonesia on per-person GDP. Is Thailand next? - South China Morning Post",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "区域供应链",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZW11cFk2b2JBN0pYdkpKaVVVdE0zRnZnOVgwb2tnMngtSmJDQXpvaEU1d1g4eDZjdGlnLVVXNE5lTXh0SGRUQ3htZWJtemRnTnktLUtHeVpwSm1ZUExVcGRQMm44RTRldk1Ba1V2NE9pejVRZlhJTGJGUWJSUlNSbGNVUk1GOHoxSHRRTVVoTDBiS2hoSHN0WDJNalh4a2c3MVFSQmYtN1A4Z2RhOHfSAa4BQVVfeXFMTThia0lIN2JkeFg1Zk9NOFJmSklLcGk1RVJKSVlwUmNqVkk0dHQ3RWR2RUhXaExRRkJmZmJjNXRPRURlN25HQ0pMU1R2eTFyNERWRXRRNzhKQ25qSVBBbWV3YmdQdTcwbGZpamZ1Z2N2SzVqbDNBMmVRNEdhVjhGU1RvSzhxRHR0RDJfdzBIeHloQlNDVTVJSXZnUDc1TGRxdVdtT2tEQUdBTGJfZ3Bn?oc=5"
     }
   ]
 }
