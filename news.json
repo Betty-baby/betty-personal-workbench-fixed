@@ -1,35 +1,15 @@
 {
-  "updatedAt": "2026-12-20T01:44+00:00",
+  "updatedAt": "2026-12-21T01:55+00:00",
   "items": [
     {
-      "category": "贸易与政策",
-      "date": "2026-12-17",
-      "source": "SupplyChainBrain",
-      "title": "Global Trade, Tariffs, and Cross-Border Agility - SupplyChainBrain",
+      "category": "供应商视角",
+      "date": "2026-12-16",
+      "source": "Coursera",
+      "title": "Supply Chain Manager: Tasks, Skills, and How to Become One - Coursera",
       "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
       "status": "待核验",
-      "stage": "贸易与政策",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ0tud25ZOENRTkpKVkdOU3ZwcHJxYXZIY0FhX29HWUJSaHItVEloRjNRUnNrTDRmQUg0UHRaWHRGZjBnZTd4SkZCeHFLbHpfcnQxUS0tckNaaTQ2cDZ2UzBkUDJGbGNDWnV4aGUwYXM0OTBfSnM2N0k0TUFxa211SElmemp2akdtYWFrcjIwRzhZaWR1MzhIRnhvWWlMbEdtVnVkTGM0Y09wb2Fua1V1eFN2bkJzUVVhRHh0Rlo5MmI?oc=5"
-    },
-    {
-      "category": "能源与原材料",
-      "date": "2026-12-14",
-      "source": "Energy Matters",
-      "title": "Australia’s Critical Minerals and the Clean Energy Supply Chain: What Homeowners Should Know - Energy Matters",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "原材料",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNEZXa19fa3FDelE1clpoZXRhZm9nc0VyLVZuX0FkZlFwLWJjTGJrdlAtYzJnVnhSN3FlT0tHOXkzWUhvRDlaTGY2dm82cDVxVHZoZjZEYnpHQzhnYXhBc2Y1bmtKQUJsTDRkb3hEVWV0aktZSXYwejVSc2xPMC1Gd1cweDlEUklmQXNLU1JpTUNVdE0?oc=5"
-    },
-    {
-      "category": "汽车供应链",
-      "date": "2026-12-14",
-      "source": "The New York Times",
-      "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries - The New York Times",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "汽车供应链",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObEZZalpmdkNQU2xnVW5FblJpRmlfTDBKRUVISGtPWEEzcmU1S24zcHRsUjk0YU1GM0c1WlhjY3NnbFEwNkVFcDA0WlRCZm1SVGVLTlc2MTBES3JKLW9jUVVqemV2M0t1ZjJzR3FKX2Vxekhkc0dtdEZmdWdtb2J1V1phQURWVExaVmJCaA?oc=5"
+      "stage": "供应商",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lbU1aYXhpdnpwLTlpc0M1M3NaWlVYSTFkNzRyZnpFQmoweC13MXo0M3pOQWxUQzM0ZE5tUm1qODRORmxIaEdlbGpLLUxncmI4RkZhbVpsaFkwWGVlS0xsTzlFQ1g?oc=5"
     },
     {
       "category": "区域供应链",
@@ -50,6 +30,16 @@
       "status": "待核验",
       "stage": "时尚供应链",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNQVV3OGlkVHRoLTVSaG9nNmpWMVQ2X2tFNl9aaGpYRkFXclZCd3M3cWtyMTl4RTJVTGh0WDlaT3Q0cnptNmVuZklSOFo4OFFYdDRfOENsNXR2LU81SmY2bmcxTjBzRWpzbGhn?oc=5"
+    },
+    {
+      "category": "科技供应链",
+      "date": "2026-12-10",
+      "source": "Spherical Insights",
+      "title": "China's Semiconductor Exports Surged 112.1% - Spherical Insights",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "科技供应链",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQT1dxdmx5dVJZNXBRQWxHMkVtRXgtdmxTTmY0RUl1dzBKcjY0M1hCeHpwcVNKWWxNdTZFdUhhVnpJNk53ZHJyeFc5VVhoa3JWVlJCZXU1eGlzWE5GbVotWGR5bTFQRzJtekp5YUUzZVdiT01WVFVWMllpaWhQdkx3RjQzamt1RHNaM1Uxd2VLQUFtRk5oRFROcFMzcmdLSW81eXNYLUdXdVBYbEpTelcxb1lob3FXaDZreXBlTXB1Z3hFaE9CMWs2c3BhQTRSeF9Nb1lDc3FFVHozdU9ocDlyX1duaWpXV3M?oc=5"
     },
     {
       "category": "汽车供应链",
@@ -200,6 +190,16 @@
       "status": "待核验",
       "stage": "贸易与政策",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOakdGSXJJZVdmUFBmbUZmWjI0VmtlQjhGMTlpY1d3eDhwZkdaV0dzdUdOQ3BJRWp4VEIyWG1PdHl2TTNhTDg5UkhJNW41Z3NzWkdYMWpVdkk2cmVFU1F6c3lvSFU4NnFwck1IX3Zmdkw5c0paUEkzelNXSGxaeWtsejhERjYwNlEybEZqVE4zQW1GNXVfOWRYWC1laC14eU1HRFBSUEtSYnI3bF95Y1JIYTdsWXRTcll0RXZ0MmljUjBwUXNJUzk5bUlkbEVvcW43eDJERzNrbVU2Q2c?oc=5"
+    },
+    {
+      "category": "供应链视角",
+      "date": "2026-11-19",
+      "source": "Kean University",
+      "title": "Kean University Supply Chain Degree Prepares Students for Maritime Careers - Kean University",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "供应链",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVEhQRGhxNnAzMTFtOEZBWFA5X1FqOXU3VkNxVjd1TDAwdV9Dd0lYTjhMSUljdEZZWEZ6YS1oZWFidTRjeWxjMnVrdGFWeVJZZDZ5bmxTNm8xZk51Y21aOVl5X0hkT3lEbURnS3AyTUFoQzlCUUE2RnE0MUxoQkpYTGJ4b1lqeXI5TjB5UVdDOXVqZURaZHRSSTRual8?oc=5"
     }
   ]
 }
