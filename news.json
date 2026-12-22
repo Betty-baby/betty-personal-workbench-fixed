@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-21T01:55+00:00",
+  "updatedAt": "2026-12-22T03:43+00:00",
   "items": [
+    {
+      "category": "汽车供应链",
+      "date": "2026-12-21",
+      "source": "Manila Bulletin",
+      "title": "DTI Secretary Roque signs EVIS IRR to accelerate PH EV manufacturing - Manila Bulletin",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "汽车供应链",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObktMeEtOQUJVMEc5c0pLREkzME1LeHBRZDBkY1JSQnBScFNKSUM5cnljbndtYUxxS0J6NnRBTFhLSWd4UG1rblRYMDNUNndBUVpVeVFEWEpWMUhjSlNVT1BzY3I0dkdSaEEzUEFiTjhRQnR4ZGV6Zm1mWV9yLVZwTHNKcnkyWkp6YzBSeFF2Vi1IaHJqWTZzOXNnLTBnZw?oc=5"
+    },
+    {
+      "category": "贸易与政策",
+      "date": "2026-12-18",
+      "source": "Sandler, Travis & Rosenberg, P.A.",
+      "title": "New Developments in Tariff Litigation - Sandler, Travis & Rosenberg, P.A.",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "贸易与政策",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT3JWUEFMV0Q1Q09VOWJDUldzX0twa0FkVk9KVVlibjQtRHhyWHhYQlliTjBvUXBxUDByS3pwRW9MQno3QkVEWDNjLTRjZW5wTFVUNDk0T2JGSHMxdndWRmQzQVg5OVFNV19BNkZuWTYzVVpEaTduTXJzYVRRSUY2ZUs0RUUxNTNKZjA4bllKUGdvY215dGRzRFE2MFNTVUQ0M1RNSXNFcVdNb0lhSUE?oc=5"
+    },
     {
       "category": "供应商视角",
       "date": "2026-12-16",
@@ -12,16 +32,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lbU1aYXhpdnpwLTlpc0M1M3NaWlVYSTFkNzRyZnpFQmoweC13MXo0M3pOQWxUQzM0ZE5tUm1qODRORmxIaEdlbGpLLUxncmI4RkZhbVpsaFkwWGVlS0xsTzlFQ1g?oc=5"
     },
     {
-      "category": "区域供应链",
-      "date": "2026-12-11",
-      "source": "CSIS | Center for Strategic and International Studies",
-      "title": "China and Southeast Asia: An Increasingly Unbalanced Relationship - CSIS | Center for Strategic and International Studies",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "区域供应链",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeS01N1ZMYVFaWUhnbG10a1dJQlJWcHlfUWtsR1o2NXp3ZTltZExmbVRETlJQc0Z4NGVFOVJwQm54TXRLS21nSXRHVWR3eGdPZzlxZ0Zvc19qdkZTNGVUSnVkb2QwYk1GRkZ2c1l4YnNDa2tJWHFRX1lPRExrS2EyOThPNUM?oc=5"
-    },
-    {
       "category": "时尚供应链",
       "date": "2026-12-11",
       "source": "Heuritech",
@@ -30,6 +40,16 @@
       "status": "待核验",
       "stage": "时尚供应链",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNQVV3OGlkVHRoLTVSaG9nNmpWMVQ2X2tFNl9aaGpYRkFXclZCd3M3cWtyMTl4RTJVTGh0WDlaT3Q0cnptNmVuZklSOFo4OFFYdDRfOENsNXR2LU81SmY2bmcxTjBzRWpzbGhn?oc=5"
+    },
+    {
+      "category": "区域供应链",
+      "date": "2026-12-11",
+      "source": "CSIS | Center for Strategic and International Studies",
+      "title": "China and Southeast Asia: An Increasingly Unbalanced Relationship - CSIS | Center for Strategic and International Studies",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "区域供应链",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeS01N1ZMYVFaWUhnbG10a1dJQlJWcHlfUWtsR1o2NXp3ZTltZExmbVRETlJQc0Z4NGVFOVJwQm54TXRLS21nSXRHVWR3eGdPZzlxZ0Zvc19qdkZTNGVUSnVkb2QwYk1GRkZ2c1l4YnNDa2tJWHFRX1lPRExrS2EyOThPNUM?oc=5"
     },
     {
       "category": "科技供应链",
@@ -82,6 +102,16 @@
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPb01uNUUtcTUzcGJ0ZjZFdlo3LUQ1MUdJRi02V1BnWkxqZlY1bm5QU0ZoOElWdXVjNFMyMkRKR3lOVnY4amZBdWRTTWlWWi03NjFXdzM3SnA2N3JuVmp2dG1MeGFMUTEzcTBISjh5VGsxaVdtUlhCaGR3RFl4Y2RtdW9OcWN6SzdoV0lUYXFVTHRZcGhWMXZWOEpFeUhxaTBQcWFNR1lvbDhxS1E3bFVBaUZIZFFtb2pqNk5ZLUpaamh3RnZ4dnI4eTk5LXhuY1F3ZTUwMVpRTDVFemZaMEZWWFl3cFFNRnJOVHpKWEJiQWItclhrVnc5YW1ja1o0aHVqU3fSAYcCQVVfeXFMTUJpeEpXRTlEVmZaazlpTGQwS1JrcThsazFUbnBSWGMwWHNpcEFvRlVjaWhSaDA3RWwxXzNtRUc4Yk5TMlFLWEFSczZEYXp4UVpKTXZnVG93WnQwWHBPS0hhelNEVWxqWGFsMnNGZk1rYzFCc0dqVzZFMG8yZWYxRWw3ZVhFMEl5a3hvVWN6allhaTYya3dyeVcxMlRPRGNVSFJVaGNhTGk0akNINFYzdjZXai1CajJWSXh5MVdjeGlJTmxKUW9tZk5UWVZTTnczMGdKSms5NDRVVF8wSUc5WXNKT0swRUM4OVhob0RBR09zT21yU0ZsR0h6YllwZGRKRGlGcVA3MkE?oc=5"
     },
     {
+      "category": "时尚供应链",
+      "date": "2026-12-07",
+      "source": "Fortune Business Insights",
+      "title": "Apparel Market Size, Share, Future Trends & Forecast, 2034 - Fortune Business Insights",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "时尚供应链",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10ZGllZmF6c0hVN3NKUllOVHFYVzl3OGJjY21VSm0zMU5EOVdkOWZmRlVVRU9QbDRTdWdsQjlkbVEtb1R0Zkh5bFY3YmpmWTFOTGdmUWplZlcwSVFqVGFrTFlWbHRWYWdoWnJ0UzR3?oc=5"
+    },
+    {
       "category": "中国供应链",
       "date": "2026-12-06",
       "source": "Logistics Viewpoints",
@@ -132,6 +162,16 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3VWNnenNXdk9LTDRadHZzUWhtRFRoeWN4aExaTUwta1ZfemFrZ3VOQnhVRktzVmYtb2lCZVF4YmZEcUFWZF9TZkpVdjBYSjFPS2o4Z1QtNVBETm5yWFI1TnF6NHVzUQ?oc=5"
     },
     {
+      "category": "中国供应链",
+      "date": "2026-11-30",
+      "source": "Supply Chain Management Review",
+      "title": "First Shift: China’s factory slowdown and Mexico’s export surge - Supply Chain Management Review",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "中国供应链",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTFgxYTJXVHA5anFMcEs1V1FqT19zc3FuWjVhN3BiMTNNcHhXWkFCZWluM3lpYkd6ZEJzMXdsV00tZk5NaDBsQ2NMd0k5S1lDUnpxaEM2bkxQOEZJQUVSMnRuWUZKd3ZHSFloNHlsRUg3TjFnUWNfYnR5NDB5c0xramNIZmhFTWdUZklPNTV3Qkx6cWc?oc=5"
+    },
+    {
       "category": "科技供应链",
       "date": "2026-11-30",
       "source": "EE Times Asia",
@@ -140,16 +180,6 @@
       "status": "待核验",
       "stage": "科技供应链",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV1NEd2YxWTJ2ODd1eGk4bExJSF9XOW1SWW96VklGLWtkSmt2TnFENjE5cEVEV0F3c2NWc3RjUzhHM3VROUJzQXg4VUtpeFlNcEpZSmxzMi1Pczc2VlcwTVpZbnBvcTh1QnZkVDc1OXlLbmh6eWJuam8xLUVCU3dESEUxUW1JNkkyZXVfLVpTSW9NdFVYeVRvcg?oc=5"
-    },
-    {
-      "category": "时尚供应链",
-      "date": "2026-11-30",
-      "source": "Fortune Business Insights",
-      "title": "Apparel Market Size, Share, Future Trends & Forecast, 2034 - Fortune Business Insights",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "时尚供应链",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10ZGllZmF6c0hVN3NKUllOVHFYVzl3OGJjY21VSm0zMU5EOVdkOWZmRlVVRU9QbDRTdWdsQjlkbVEtb1R0Zkh5bFY3YmpmWTFOTGdmUWplZlcwSVFqVGFrTFlWbHRWYWdoWnJ0UzR3?oc=5"
     },
     {
       "category": "时尚供应链",
@@ -170,36 +200,6 @@
       "status": "待核验",
       "stage": "中国供应链",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLU9US1BOV2RPeGsxR3VxN1pHT3JiQy00dWNzSU1XN0hZNi1PRmZwQUlFaTl2TnQ5WjVYY0w0d2xudnJaMmdQLUFxdEZkYWRiaTMzUUJUbWw5Q0VxZjhKYk8tWldsVHVKVEtXdG5nSDhWa1ZpYjg2YlJvMGVuNUkzVEd4NU9HMmNlemp2S1FHMkdFUXZpLUlzc2ZoU3N2aUVyOEhvRUdXOHVZMGJRaGxjd0JVbUVEWkgtLXc1cnN6MVhXMkxVQlBGLVhPdmZSdFRIZ3RTS1lxOHJHZDRnSWRoVTZod05INTNnOUlYTF9NLThfQjA?oc=5"
-    },
-    {
-      "category": "物流视角",
-      "date": "2026-11-26",
-      "source": "UN Trade and Development (UNCTAD)",
-      "title": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "物流",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkJWZ25BZ19sUDVrTU5Pb0g5NHpHZFNNV0V3RXJ2WDFoTjUzWlRvYzNtZ29XRXVDdEFBb1B0NEMtX3FsRU91NnU0aVJMcWhvUjExc2toQ0xyVGNHellEc3JWNjdWWHJxLWNaaFFUbUJxd05VX1BTRkw4c05aU3kwTUVNWEZrWlJ4d0dtdzlSaVp4dlU2cE1XYkh2ekU1dTR5Tk9YNjVrd2ZwdFdf?oc=5"
-    },
-    {
-      "category": "贸易与政策",
-      "date": "2026-11-25",
-      "source": "Sandler, Travis & Rosenberg, P.A.",
-      "title": "Section 301 Tariffs of 15 to 40 Percent Proposed on 14 Trading Partners - Sandler, Travis & Rosenberg, P.A.",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "贸易与政策",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOakdGSXJJZVdmUFBmbUZmWjI0VmtlQjhGMTlpY1d3eDhwZkdaV0dzdUdOQ3BJRWp4VEIyWG1PdHl2TTNhTDg5UkhJNW41Z3NzWkdYMWpVdkk2cmVFU1F6c3lvSFU4NnFwck1IX3Zmdkw5c0paUEkzelNXSGxaeWtsejhERjYwNlEybEZqVE4zQW1GNXVfOWRYWC1laC14eU1HRFBSUEtSYnI3bF95Y1JIYTdsWXRTcll0RXZ0MmljUjBwUXNJUzk5bUlkbEVvcW43eDJERzNrbVU2Q2c?oc=5"
-    },
-    {
-      "category": "供应链视角",
-      "date": "2026-11-19",
-      "source": "Kean University",
-      "title": "Kean University Supply Chain Degree Prepares Students for Maritime Careers - Kean University",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "供应链",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVEhQRGhxNnAzMTFtOEZBWFA5X1FqOXU3VkNxVjd1TDAwdV9Dd0lYTjhMSUljdEZZWEZ6YS1oZWFidTRjeWxjMnVrdGFWeVJZZDZ5bmxTNm8xZk51Y21aOVl5X0hkT3lEbURnS3AyTUFoQzlCUUE2RnE0MUxoQkpYTGJ4b1lqeXI5TjB5UVdDOXVqZURaZHRSSTRual8?oc=5"
     }
   ]
 }
