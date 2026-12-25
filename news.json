@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-24T03:02+00:00",
+  "updatedAt": "2026-12-25T02:55+00:00",
   "items": [
+    {
+      "category": "汽车供应链",
+      "date": "2026-12-24",
+      "source": "Mexico Business News",
+      "title": "OEMs Weigh Mexico vs. US Southeast for Next-Gen EV Plants - Mexico Business News",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "汽车供应链",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMDVKNlktTmcteDM2UTg1cUdQNFlxMXA3SHROM3BORzhFejhJTGt6RTFfR2s0VWhyR2xEeUVNZjZNWGZJN2owVng3WnhzaHVDaHFjTHh1YUpuWDV2VGZoR0RrMTBqT0VDTTU4ZHNocHIyMXlQM1lkbUFZbjlNUTR4NTRsWWhWeDFXRExEb2c4Xy02Tl9FMnRNYWxqRVU?oc=5"
+    },
+    {
+      "category": "汽车供应链",
+      "date": "2026-12-24",
+      "source": "InsideEVs",
+      "title": "Europe Is Learning An Uncomfortable Truth About Local Battery Production - InsideEVs",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "汽车供应链",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2VYVzRuc3QzSVNnbHd5aWF2OVZmM1FkRXYydk5iNUkzTHZVUVRIVTFrSlRfZXhBdzdDUkxubEtRREhxQ0hOQ3FMMWE0U0xMTEZpTU5UcTB0NExVUWxXR29DZUlfdTlzZFR6TjBNa3c0MDRVTHJfOERSOE5zQVl1QmN6VFYtUGF3dFJF?oc=5"
+    },
+    {
+      "category": "汽车供应链",
+      "date": "2026-12-23",
+      "source": "Automotive News",
+      "title": "Battery materials production at Posco, GM plant in Quebec delayed again - Automotive News",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "汽车供应链",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1RSMXM2TV95REhVU2xlSGdwYS1nWXJtc213T2FOOEozQzRmQjB6dHM0TWo5QUh5MExzVnBhckIyT1hQU0l3WWpweW5JWVFIN0tFLXlRNkJldDhsclJEMjZ3NWdiR2RBSzFEam41UFNkUHN1dkpVUFFPd0ozVHdSV2N6UzVadFdtUkpyd3BUUVNpcUNyN0UxSEJR?oc=5"
+    },
     {
       "category": "汽车供应链",
       "date": "2026-12-23",
@@ -10,6 +40,16 @@
       "status": "待核验",
       "stage": "汽车供应链",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONTd1QnY5UUljbzRuQm15aE53eGwzRkRwalJ4MFdvQjllMlNKYW11ai1hTWE3eHJnRmdWcXZpNDcxWEh6aEc3NUhSTllVUXRId2NINlZjd1IwQ1duR2NXSHVlWl9CNEh5bENNc2xrY0JEbGVSX2hGRzBWa25zTEs5XzZtOFA4NDJFUmRoV3pacHpEQ3pRVW95UU9MSlJLLW9iLTAwTFB2MWs0alF3SXNfUzlSelBtQQ?oc=5"
+    },
+    {
+      "category": "贸易与政策",
+      "date": "2026-12-18",
+      "source": "Sandler, Travis & Rosenberg, P.A.",
+      "title": "New Developments in Tariff Litigation - Sandler, Travis & Rosenberg, P.A.",
+      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
+      "status": "待核验",
+      "stage": "贸易与政策",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT3JWUEFMV0Q1Q09VOWJDUldzX0twa0FkVk9KVVlibjQtRHhyWHhYQlliTjBvUXBxUDByS3pwRW9MQno3QkVEWDNjLTRjZW5wTFVUNDk0T2JGSHMxdndWRmQzQVg5OVFNV19BNkZuWTYzVVpEaTduTXJzYVRRSUY2ZUs0RUUxNTNKZjA4bllKUGdvY215dGRzRFE2MFNTVUQ0M1RNSXNFcVdNb0lhSUE?oc=5"
     },
     {
       "category": "时尚供应链",
@@ -102,26 +142,6 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcmJrdF9PUDEtNVllakpfYzhOcmtSUk9hZGotY0VaR3oyMlpoTFpRb3NIZE5WcHhzZFJiMEdNQlJ5MC0yR3lxa0VHR0FndUlOYXJ5RjdsUUQ3bER1NzFBRkNTeXBsWDVaYmNMSVFzdC1LXzRUT3NVekg1TzN3dUQ4bkFYRU9wSXB1VHVGUnB1aF9EMDNzMExkeHJHZThPQS0yQ2ZRTjBjZGtqQ1NHTUFqX1BCZi1VdjAxNEJ1NEs2cEJyZ3hSNzY0ZVdDclpwZw?oc=5"
     },
     {
-      "category": "汽车供应链",
-      "date": "2026-12-04",
-      "source": "Automotive News",
-      "title": "70% of EVs made in Europe would miss EU local-content target, industry study finds - Automotive News",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "汽车供应链",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnN0NWtnN0JxSHZrYlRYX1pGeFF0YkVCZDEybGZPRzlVcnU3elAxUy1KM0F6NTRvQmxuSFZiLTN4ZjN0ckRmM3NrNnNXb0ZKVEJUU2l0NTZWNnNzM3pOWEh0Nk1FamRYZWlRSm8zdVdWOWZWMzVWaHUtZ1QtX01lZ044T28xaEYyMzZ3UjBn?oc=5"
-    },
-    {
-      "category": "科技供应链",
-      "date": "2026-12-04",
-      "source": "DQ",
-      "title": "Beyond chip manufacturing: Why India’s technology supply chain needs stronger distribution ecosystem? - DQ",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "科技供应链",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQalpQMTVTSDNSOS01alBUazZvaDQ1R0ducXBEN3lJazVjSFV1VUo3aWdJNWcwNXJEWENXZW9WVkZpQjJDWHFUWmNsZi1OZlhERUM2TWl0UUgxazJOejJpMmFSbWFUU2NIRnhPSGFTNG9QeVhrWTV1NXNIeXRtUnZrWmVaOWJuekptdVFXcFRTZjR6TmFaMTRrSFpZWFdMUG44WnhSREhlYTNKRjRGRnkxSnFIc2dWZDBUUWZSbEVxd1ItaUNaZXBUVUYtU213NFVzVWF4YUVrUHZCVHFzT1pF0gHfAUFVX3lxTFBqWlAxNVNIM1I5LTVqUFRrNm9oNDVHR25xcEQ3eUlrNWNIVXVVSjdpZ0k1ZzA1ckRYQ1dlb1ZWRmlCMkNYcVRaY2xmLU5mWERFQzZNaXRRSDFrMk56MmkyYVJtYVRTY0hGeE9IYVM0b1B5WGtZNXU1c0h5dG1SdmtaZVo5Ym56Sm11UVdwVFNmNHpOYVoxNGtIWllYV0xQbjhaeFJESGVhM0pGNEZGeTFKcUhzZ1ZkMFRRZlJsRXF3Ui1pQ1plcFRVRi1TbXc0VXNVYXhhRWtQdkJUcXNPWkU?oc=5"
-    },
-    {
       "category": "能源与原材料",
       "date": "2026-12-03",
       "source": "Consultancy.asia",
@@ -180,26 +200,6 @@
       "status": "待核验",
       "stage": "中国供应链",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcFNTbU1PY3ZIeFQ5aUFIZXBZSlN0Sm14TUtmU19UaDM0QnV4dmhYd3hJZEk4THBwdlAwdlJLeGJlaXhEUDF1LUV0VktMU2tTVGVRcl9iR0hmZzdrN1NaeXZTU3JiY3VILTFNQWRFa253ejNPUjZHNkktaTBPakN2LWtPSE9OMmRhNVNzb01hbDZ4aFpQekdvMTFyQ2o2Z0R6azZUZXljZ1JUWHdUc2hQNXpZNXdzbVZMX2wwWWpnbzNwNE1MSHNpUkRmLTNRc2pjN2dPcDdOMU1qOHl4WF92bjUyVks5RGpHZE1xTnYwNkd6UXc?oc=5"
-    },
-    {
-      "category": "物流视角",
-      "date": "2026-11-26",
-      "source": "UN Trade and Development (UNCTAD)",
-      "title": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "物流",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkJWZ25BZ19sUDVrTU5Pb0g5NHpHZFNNV0V3RXJ2WDFoTjUzWlRvYzNtZ29XRXVDdEFBb1B0NEMtX3FsRU91NnU0aVJMcWhvUjExc2toQ0xyVGNHellEc3JWNjdWWHJxLWNaaFFUbUJxd05VX1BTRkw4c05aU3kwTUVNWEZrWlJ4d0dtdzlSaVp4dlU2cE1XYkh2ekU1dTR5Tk9YNjVrd2ZwdFdf?oc=5"
-    },
-    {
-      "category": "贸易与政策",
-      "date": "2026-11-25",
-      "source": "Sandler, Travis & Rosenberg, P.A.",
-      "title": "Section 301 Tariffs of 15 to 40 Percent Proposed on 14 Trading Partners - Sandler, Travis & Rosenberg, P.A.",
-      "summary": "公开RSS新闻线索。阅读原文后，在WorkBench里记录：发生了什么？影响哪个供应链环节？下一步应该查看什么数据？",
-      "status": "待核验",
-      "stage": "贸易与政策",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOakdGSXJJZVdmUFBmbUZmWjI0VmtlQjhGMTlpY1d3eDhwZkdaV0dzdUdOQ3BJRWp4VEIyWG1PdHl2TTNhTDg5UkhJNW41Z3NzWkdYMWpVdkk2cmVFU1F6c3lvSFU4NnFwck1IX3Zmdkw5c0paUEkzelNXSGxaeWtsejhERjYwNlEybEZqVE4zQW1GNXVfOWRYWC1laC14eU1HRFBSUEtSYnI3bF95Y1JIYTdsWXRTcll0RXZ0MmljUjBwUXNJUzk5bUlkbEVvcW43eDJERzNrbVU2Q2c?oc=5"
     }
   ]
 }
